@@ -2,8 +2,8 @@
 
 Code, daily monitoring data and result tables for the paper:
 
-> Donghyun Lee. Hard constraints make an accurate hybrid chlorophyll-a forecast interpretable: a process equation with an
-> xLSTM correction. Submitted to *Ecological Informatics*.
+> Donghyun Lee (2027). Hard constraints make an accurate hybrid chlorophyll-a forecast interpretable: A process equation
+> with an xLSTM correction. *Ecological Informatics*, 101, 104185. https://doi.org/10.1016/j.ecoinf.2026.104185
 
 This study forecasts daily chlorophyll-a (Chl-a) 1, 3, 7 and 14 days ahead across 27 stations of South Korea's automatic
 water-quality monitoring network during the 2024–2025 test years. At each station, the hybrid model steps a five-constant
@@ -18,6 +18,7 @@ You can verify the paper at three reproducibility levels:
 | B | Recomputes the result tables from the saved forecasts and model files | This package plus three archives (about 730 MB to download, 3.2 GB unpacked) | About 7 minutes on a CPU |
 | C | Trains the models again | This package, one NVIDIA GPU | About 29 hours on one RTX 4090 |
 
+Paper: https://doi.org/10.1016/j.ecoinf.2026.104185 (*Ecological Informatics*, Vol. 101, 104185; available online 10 December 2026)
 Repository: https://github.com/donghyunlee-lab/chla-hybrid-forecast
 Archive record (package and large archives): https://doi.org/10.5281/zenodo.24470518
 
@@ -190,10 +191,24 @@ Source code carries the MIT license (`LICENSE`), while compiled datasets and res
 
 ## How to cite
 
-Please cite the paper (`CITATION.cff`):
+Please cite the published paper (`CITATION.cff`):
 
-Donghyun Lee. Hard constraints make an accurate hybrid chlorophyll-a forecast interpretable: a process equation with an xLSTM
-correction. Submitted to *Ecological Informatics*. Package DOI: https://doi.org/10.5281/zenodo.24470518.
+Donghyun Lee (2027). Hard constraints make an accurate hybrid chlorophyll-a forecast interpretable: A process equation with
+an xLSTM correction. *Ecological Informatics*, 101, 104185. https://doi.org/10.1016/j.ecoinf.2026.104185. Package DOI:
+https://doi.org/10.5281/zenodo.24470518.
+
+```bibtex
+@article{lee2027chla,
+  author  = {Lee, Donghyun},
+  title   = {Hard constraints make an accurate hybrid chlorophyll-a forecast interpretable: A process equation with an xLSTM correction},
+  journal = {Ecological Informatics},
+  volume  = {101},
+  pages   = {104185},
+  year    = {2027},
+  issn    = {1574-9541},
+  doi     = {10.1016/j.ecoinf.2026.104185}
+}
+```
 
 ## Contact
 

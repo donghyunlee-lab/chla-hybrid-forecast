@@ -29,7 +29,7 @@ version: "1.0.0"
 date-released: "2026-11-24"
 preferred-citation:
   type: article
-  title: "Hard constraints make an accurate hybrid chlorophyll-a forecast interpretable: a process equation with an xLSTM correction"
+  title: "Hard constraints make an accurate hybrid chlorophyll-a forecast interpretable: A process equation with an xLSTM correction"
   authors:
     - family-names: Lee
       given-names: Donghyun
@@ -37,5 +37,8 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0002-1461-2556"
       affiliation: "Division of Social Science & AI, Hankuk University of Foreign Studies, 107 Imun-ro, Dongdaemun-gu, Seoul 02450, Republic of Korea, and R&D Center, AI Korea inc., Incheon, Republic of Korea"
   journal: "Ecological Informatics"
-  status: submitted
-  notes: "Under review at Ecological Informatics."
+  volume: 101
+  start: 104185
+  year: 2027
+  issn: "1574-9541"
+  doi: "10.1016/j.ecoinf.2026.104185"
