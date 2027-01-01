@@ -230,12 +230,15 @@ def basic_metrics(y, p) -> dict:
 def bloom_metrics(y, p, dates=None) -> dict:
     y, p = np.asarray(y, float), np.asarray(p, float)
     m = ~(np.isnan(y) | np.isnan(p)); y, p = y[m], p[m]
+    if dates is not None:
+        dates = np.asarray(dates)[m]
     out = {}
     for thr in BLOOM_THRESHOLDS:
         oy, op = y >= thr, p >= thr
         tp, fp, fn = int(np.sum(oy & op)), int(np.sum(~oy & op)), int(np.sum(oy & ~op))
         prec = tp / (tp + fp) if tp + fp else np.nan; rec = tp / (tp + fn) if tp + fn else np.nan
-        f1 = 2 * prec * rec / (prec + rec) if (tp + fp) and (tp + fn) and (prec + rec) else np.nan
+        denom = 2 * tp + fp + fn
+        f1 = 2 * tp / denom if denom else np.nan
         out[f"thr{int(thr)}"] = {"events_obs": int(oy.sum()), "events_pred": int(op.sum()), "tp": tp, "fp": fp, "fn": fn,
                                  "precision": prec, "recall": rec, "f1": f1}
     if len(y):
